@@ -14,7 +14,8 @@ providência se apoia. Ele costuma ser escrito no fim do turno, muitas
 vezes depois de vários atendimentos seguidos. Um item esquecido ou uma
 providência sem fundamentação gera retrabalho e expõe quem assinou.
 
-O SIAO aponta o que está faltando — e mostra a norma que exige aquilo.
+O SIAO aponta o que está faltando — e mostra a norma que exige aquilo,
+dentro do conjunto de normas já cadastrado.
 
 ## Decisões de arquitetura
 
@@ -52,7 +53,16 @@ provedor configurado para não reter o conteúdo enviado.
 ## Estado
 
 Em desenvolvimento ativo, com versão distribuível assinada em uso para
-testes. Funcionalidade em construção não é anunciada como pronta.
+testes.
+
+| Parte | Estado |
+|---|---|
+| Registro do atendimento, modo guiado, revisão e exportação em texto | em uso para testes |
+| Redação assistida por modelo de linguagem | em uso para testes |
+| Motor de regras e pendências com fundamentação | no aplicativo; o conjunto de normas cadastradas está sendo ampliado |
+| Cópia de segurança cifrada e restauração | em desenvolvimento |
+
+Funcionalidade em construção não é anunciada como pronta.
 
 ## Privacidade
 
